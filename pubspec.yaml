@@ -1,8 +1,8 @@
-name: islamic_kit
+name: islamic_kit_flutter
 description: "Plug-and-play Islamic SDK for Flutter apps. Provides Quran, prayer times, adhkar, hadith, and automatic Islamic content with multi-language support (Arabic, English, French)."
 version: 1.0.0
-homepage: https://github.com/yourusername/islamic_kit
-repository: https://github.com/yourusername/islamic_kit
+homepage: https://github.com/Ouknik/islamic_kit
+repository: https://github.com/Ouknik/islamic_kit
 issue_tracker: https://github.com/yourusername/islamic_kit/issues
 
 environment:
