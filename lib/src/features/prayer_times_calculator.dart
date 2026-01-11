@@ -117,10 +117,6 @@ class PrayerTimesCalculator {
         0.020 * math.sin(2 * g * _degreesToRadians);
     
     final e = 23.439 - 0.00000036 * d;
-    final ra = math.atan2(
-      math.cos(e * _degreesToRadians) * math.sin(l * _degreesToRadians),
-      math.cos(l * _degreesToRadians),
-    ) * _radiansToDegrees;
     
     return math.asin(
       math.sin(e * _degreesToRadians) * math.sin(l * _degreesToRadians),
