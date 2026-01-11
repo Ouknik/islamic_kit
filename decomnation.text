@@ -1,0 +1,309 @@
+Great — here is your idea rewritten as a **complete, precise, professional project specification in English**, suitable for documentation, pitching, GitHub README, or future development.
+
+---
+
+# 📦 Project Concept: Plug-and-Play Islamic SDK for Flutter Apps
+
+## 1. Project Vision
+
+Build a **Flutter library (SDK/package)** that allows **any mobile application** (e-commerce, social media, services, games, etc.) to seamlessly offer Islamic features to its users **without forcing the developer to design UI or complex logic**.
+
+The SDK behaves like a **permission system**:
+
+* On first app launch, it automatically asks the user whether they are interested in Islamic content.
+* If the user accepts, the SDK guides them through selecting the types of reminders they want.
+* Based on the user’s choices, the SDK automatically activates notifications and services.
+* The developer only installs the package — everything else works automatically.
+
+---
+
+## 2. Core Principle
+
+> The SDK must be:
+
+* Plug & Play
+* Modular
+* Non-intrusive
+* Fully optional for the user
+* Fully automatic for the developer
+
+The developer:
+
+* Does **not** design screens
+* Does **not** manage onboarding
+* Does **not** build notification logic
+* Only installs the library
+
+The user:
+
+* Keeps full control
+* Can accept, decline, or postpone
+* Can change preferences later
+
+---
+
+## 3. User Experience Flow (Onboarding Behavior)
+
+### First time the user opens the app:
+
+An elegant screen automatically appears (injected by the SDK):
+
+> 🌙 *“Would you like to receive Islamic content such as Quran, prayer times, and daily reminders inside this app?”*
+
+Buttons:
+
+* ✅ Yes, I’m interested
+* ⏰ Remind me later
+* ❌ No, I’m not interested
+
+---
+
+### If the user selects **Yes**
+
+They are taken to a second screen:
+
+> Choose what you want to receive:
+
+Checkbox options:
+
+* Prayer time reminders
+* Morning & evening adhkar
+* Daily Quran wird
+* Daily hadith
+* Salawat reminders
+
+Button:
+
+> Activate selected features
+
+After confirmation:
+
+* Preferences are saved
+* Notifications are scheduled
+* The onboarding never appears again
+
+---
+
+### If the user selects **Remind me later**
+
+* No features are activated
+* The same prompt appears again next time the app is opened
+
+---
+
+### If the user selects **Not interested**
+
+* The SDK saves the refusal
+* The onboarding screen will never appear again
+* No services are activated
+
+---
+
+## 4. Features Provided by the SDK
+
+### 📖 Quran Module
+
+* Full Quran text (offline)
+* Surah and ayah structure
+* Search functionality
+* Optional daily wird system
+
+### 🕌 Prayer Times Module
+
+* Accurate prayer time calculation (offline)
+* Supports multiple calculation methods:
+
+  * Muslim World League
+  * Umm Al-Qura
+  * Egyptian
+  * ISNA
+* Automatic prayer notifications
+
+### 📿 Adhkar Module
+
+* Morning adhkar
+* Evening adhkar
+* After prayer adhkar
+* Sleep adhkar
+* Random reminders throughout the day
+
+### 📜 Hadith Module
+
+* Daily hadith notifications
+* Collections such as:
+
+  * Forty Nawawi
+  * Riyad As-Salihin (optional)
+* Offline text storage
+
+### 🔔 Notification Engine
+
+* Local notifications (even when the app is closed)
+* Scheduled intelligently based on:
+
+  * Prayer times
+  * User preferences
+  * Time windows
+* Fully automatic
+
+---
+
+## 5. Zero-Configuration for Developers
+
+A developer using the SDK only needs:
+
+```dart
+void main() async {
+  await IslamicKit.autoInit();
+  runApp(MyApp());
+}
+```
+
+That’s it.
+
+The SDK will:
+
+* Detect first launch
+* Display onboarding
+* Store user decisions
+* Handle permissions
+* Schedule notifications
+* Manage everything internally
+
+No UI integration required.
+
+---
+
+## 6. Optional Advanced Control for Developers
+
+For developers who want more control, the SDK can optionally provide APIs such as:
+
+```dart
+IslamicKit.enablePrayerReminders();
+IslamicKit.disableAdhkar();
+IslamicKit.getUserPreferences();
+IslamicKit.resetOnboarding();
+```
+
+But these are **optional**, not required.
+
+---
+
+## 7. Persistence & User State Management
+
+Internally, the SDK manages:
+
+* User onboarding state:
+
+  * Not asked
+  * Accepted
+  * Declined
+  * Remind later
+
+* User feature preferences:
+
+  * prayerReminders: true
+  * adhkarReminders: false
+  * quranWird: true
+  * hadith: false
+
+Stored using:
+
+* SharedPreferences (or secure storage if needed)
+
+---
+
+## 8. Technical Architecture
+
+Internally structured as:
+
+* Core Engine
+* Onboarding Manager
+* Reminder Scheduler
+* Notification Manager
+* Data Modules (Quran, Adhkar, Hadith)
+* Storage Layer
+
+The SDK injects its UI using:
+
+* Overlay system
+* Navigator observer
+* App lifecycle detection
+
+So it works independently of the app structure.
+
+---
+
+## 9. Compatibility
+
+The SDK must:
+
+* Work in any Flutter app:
+
+  * E-commerce
+  * Banking
+  * Education
+  * Games
+  * Social apps
+* Not interfere with routing
+* Not break existing UI
+* Be lightweight
+* Work offline
+
+---
+
+## 10. Long-Term Vision
+
+This SDK can evolve into:
+
+* A global Islamic engagement SDK
+* A monetizable developer product
+* A featured package on pub.dev
+* A standard tool used in Muslim-world apps
+* A cross-platform Islamic engagement system
+
+---
+
+## 11. Project Identity (Name Ideas)
+
+Professional package name suggestions:
+
+* `islamic_sdk`
+* `flutter_islamic_core`
+* `deen_sdk`
+* `islamic_engagement_kit`
+* `iman_kit`
+* `islamic_experience_sdk`
+
+Best technical choice:
+
+> **islamic_sdk**
+> or
+> **flutter_islamic_kit**
+
+---
+
+## Final Summary
+
+> You are not building just a Flutter package.
+> You are building a **universal Islamic engagement system** that can plug into any app with almost zero effort.
+
+This is:
+
+* Technically feasible
+* Innovative
+* Valuable
+* Unique
+* Potentially very impactful
+
+---
+
+If you want, next step I can help you with:
+
+✅ Turning this into a real architecture
+✅ Writing the first real Dart code
+✅ Creating the package structure
+✅ Building the onboarding screen
+✅ Preparing a publishable version for pub.dev
+
+
